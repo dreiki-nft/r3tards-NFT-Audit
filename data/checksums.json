@@ -538,8 +538,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "eded3221fdeb5ccc92014b04355ad7a24d70d1035f83e0efc53e1a814c1f64cb",
-      "bytes": 18915,
+      "sha256": "ffde2504a2803e6079f8bcec72543e945d1b1cfd8d051a31edf35d9e711c5f38",
+      "bytes": 21042,
       "rowCount": null
     },
     {
@@ -594,6 +594,48 @@
       "file": "SECURITY.md",
       "sha256": "01b40a2e5237b7f65bf6a30a286be08efc1776bed05630d7a937c0edba97af53",
       "bytes": 1338,
+      "rowCount": null
+    },
+    {
+      "file": "snapshots/2026-12-26/royalties/other_payments.csv",
+      "sha256": "49ba1ceb50931686a1f40371cca6b0c13f34f9c1769f72eade7c1bc7d26bd4b8",
+      "bytes": 8916,
+      "rowCount": 72
+    },
+    {
+      "file": "snapshots/2026-12-26/royalties/royalties.csv",
+      "sha256": "02d95d055c0768ac17dcf6a8e904345ab991523b016e04d8dbf0807281643c38",
+      "bytes": 43498,
+      "rowCount": 354
+    },
+    {
+      "file": "snapshots/2026-12-26/stake_events.csv",
+      "sha256": "a8cbc30fc21905697afff78ad53b622b8e85dcace4d81d15abe57d43d2563ca9",
+      "bytes": 14089,
+      "rowCount": 105
+    },
+    {
+      "file": "snapshots/2026-12-26/stake.json",
+      "sha256": "c187522412b1b12f36f82fb3ba9877ce592382fbb18767f7f6be831eb2946450",
+      "bytes": 2330,
+      "rowCount": null
+    },
+    {
+      "file": "snapshots/2026-12-26/summary.json",
+      "sha256": "c3ac93244f7f9ff82d7f824fead22ff774fb77d07c3ce5d3b4f4cfc4aac6a08b",
+      "bytes": 1201,
+      "rowCount": null
+    },
+    {
+      "file": "snapshots/2026-12-26/supply.json",
+      "sha256": "5ea9f53d0fc082ba7589032072bc96ee963b60097f1e3aeaca7c1f4e1d27ce50",
+      "bytes": 129,
+      "rowCount": null
+    },
+    {
+      "file": "snapshots/take-snapshot.mjs",
+      "sha256": "3bc6b9f2ba6095899dcc37c947e1df0814e154320d68c12fbde427d32d206c8d",
+      "bytes": 14672,
       "rowCount": null
     }
   ]

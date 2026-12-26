@@ -1,0 +1,72 @@
+{
+  "snapshotBlock": 134292273,
+  "time": "2026-12-26T23:40:01.000Z",
+  "wallets": {
+    "teamDeployerRoyalty": {
+      "address": "0x40Ea55E0b8f02f8eBc9D91e082e202ed988647fA",
+      "validators": [
+        {
+          "validatorId": 154,
+          "stake": "200147.927235308579227864",
+          "unclaimed": "3.589207365871062413",
+          "pending": "0"
+        }
+      ],
+      "shMON": "0",
+      "shMONinMON": "0"
+    },
+    "activations": {
+      "address": "0x18d5346216315667c51d69f346e3c768136f8018",
+      "validators": [],
+      "shMON": "0",
+      "shMONinMON": "0"
+    },
+    "futureCollabsPartners": {
+      "address": "0xf10ed040f182511ef2179adea749920881a4eef9",
+      "validators": [],
+      "shMON": "0",
+      "shMONinMON": "0"
+    },
+    "communityTreasury": {
+      "address": "0xdfc19dd5f80048df12d7a71cb01226f8ce24a954",
+      "validators": [],
+      "shMON": "0",
+      "shMONinMON": "0"
+    }
+  },
+  "fastlane": {
+    "note": "shMON committed to FastLane by the deployer wallet: sent into the shMON contract minus sent back. It secures a private RPC. It is staked MON, not revenue.",
+    "committedShMON": "21122.675121040207646238",
+    "worthMON": "35294.423170573263224018",
+    "transfers": [
+      {
+        "block": 110597126,
+        "time": "2026-10-04T23:26:25.000Z",
+        "tx": "0x2c66c3b5cd339fd755ee4140782fa0e63e739d9efe70974a9a9922d85108e12c",
+        "from": "0x0000000000000000000000000000000000000000",
+        "to": "0x40ea55e0b8f02f8ebc9d91e082e202ed988647fa",
+        "shMON": "21122.675121040207646238"
+      },
+      {
+        "block": 110597228,
+        "time": "2026-10-04T23:26:56.000Z",
+        "tx": "0x77eca429fc3cfd0b074a6f7fded2133093dd29e6616b889b6a2bf2acad022564",
+        "from": "0x40ea55e0b8f02f8ebc9d91e082e202ed988647fa",
+        "to": "0x1b68626dca36c7fe922fd2d55e4f631d962de19c",
+        "shMON": "21122.675121040207646238"
+      }
+    ]
+  },
+  "deployer": {
+    "stakedNow": "200147.927235308579227864",
+    "stakedByEvents": "200147.927235308579227864",
+    "addsUp": true,
+    "sinceMaySnapshot": {
+      "delegatedIncludingCompounded": "1312.752991279411430502",
+      "undelegated": "83111",
+      "withdrawn": "83112.82008401331030799",
+      "rewardsClaimed": "15059.040651472849129826"
+    },
+    "rewardsClaimedEver": "18907.997651125750950992"
+  }
+}
