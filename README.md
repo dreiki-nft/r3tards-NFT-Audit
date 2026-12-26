@@ -37,7 +37,28 @@ Canonical config is stored in [`config.json`](./config.json).
 - [Download the report as DOCX](./r3tards-transparency.docx)
 - [Download the report as PDF](./r3tards-transparency.pdf)
 
-## Quick summary
+## December 2026 update
+
+A second snapshot, taken at block `134,292,273` (2026-12-26), sits next to the canonical one in [`snapshots/2026-12-26/`](./snapshots/2026-12-26/). The May files, release and signatures below are unchanged.
+
+| Category | May 2026 | December 2026 |
+|---|---:|---:|
+| Matched likely royalties | 78,483.61 MON in 241 txs | **131,354.17 MON in 354 txs** |
+| Deployer stake with `forthenads` | 281,946.17 MON | 200,147.93 MON |
+| Deployer shMON committed to FastLane | 0 | 21,122.68 shMON, worth 35,294.42 MON |
+| Staking rewards claimed since May | n/a | 15,059.04 MON |
+| Burned NFTs | 2 | 2 |
+| NFTs in the team lock | 35 | 35 |
+
+**What changed in the stake.** Since May the deployer wallet unstaked 83,111 MON from `forthenads`. On October 4, 2026 it staked 34,444 MON for shMON ([tx](https://monadscan.com/tx/0x2c66c3b5cd339fd755ee4140782fa0e63e739d9efe70974a9a9922d85108e12c)) and committed it to FastLane ([tx](https://monadscan.com/tx/0x77eca429fc3cfd0b074a6f7fded2133093dd29e6616b889b6a2bf2acad022564)) for the private RPC that [r3OS](https://r3os.app) runs on. That MON is still staked. It is not revenue.
+
+**Transfers to the builder.** Since the May snapshot, the builder's personal wallet received 146,254 MON from the deployer wallet and sent back 39,558 MON. The net 106,696 MON covered r3OS running costs (subscriptions the builder first paid himself) and the builder's own pay for working on it full-time. The amounts are native MON transfers read from the explorer on December 26, 2026. What they were for is the project's own statement: receipts are not in this repo.
+
+**How royalties are matched now.** Same rule as in May: a payment to the royalty wallet counts when an r3tard changed hands in the same transaction. May checked each payment's receipt. This snapshot compares transaction hashes with the collection's full transfer list, because many RPCs no longer serve old receipts. Up to the May block both give 78,483.61 MON in 241 transactions. The same limitations apply.
+
+To take a new one: `ETHERSCAN_API_KEY=... RPC_URL=... node snapshots/take-snapshot.mjs`
+
+## Quick summary (May 2026 snapshot)
 
 | Category | Result | Proof status |
 |---|---:|---|

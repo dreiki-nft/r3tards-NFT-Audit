@@ -1,0 +1,47 @@
+{
+  "snapshotBlock": 134292273,
+  "time": "2026-12-26T23:40:01.000Z",
+  "canonicalSnapshotBlock": 77822541,
+  "royalties": {
+    "transfersRead": 3509,
+    "payments": 426,
+    "txs": 354,
+    "totalMON": "131354.1725",
+    "upToMaySnapshot": {
+      "txs": 241,
+      "totalMON": "78483.61"
+    },
+    "byMonth": {
+      "2026-04": "55520.1755",
+      "2026-05": "28634.0255",
+      "2026-06": "13631.3565",
+      "2026-07": "11295.3255",
+      "2026-08": "8337.47",
+      "2026-09": "2651",
+      "2026-10": "1044.2995",
+      "2026-11": "5846.717",
+      "2026-12": "4393.803"
+    }
+  },
+  "stake": {
+    "stakedNow": "200147.927235308579227864",
+    "stakedByEvents": "200147.927235308579227864",
+    "addsUp": true,
+    "sinceMaySnapshot": {
+      "delegatedIncludingCompounded": "1312.752991279411430502",
+      "undelegated": "83111",
+      "withdrawn": "83112.82008401331030799",
+      "rewardsClaimed": "15059.040651472849129826"
+    },
+    "rewardsClaimedEver": "18907.997651125750950992"
+  },
+  "fastlane": {
+    "committedShMON": "21122.675121040207646238",
+    "worthMON": "35294.423170573263224018"
+  },
+  "supply": {
+    "totalSupplyRead": 1033,
+    "burned": 2,
+    "locked": 35
+  }
+}
